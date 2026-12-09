@@ -13,8 +13,8 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const LINE =
   'Offer small shops a $50 AI-agent setup: automate their WhatsApp replies and daily stock sheet. Find 20 shops in local business groups, demo one setup free, charge $50 each — 20 clients in week one is $1,000.';
 
-// The gate only accepts 1-900 characters: fail loudly instead of submitting
-// an invalid entry.
+// The gate only accepts 1-900 characters in a short playbook: fail loudly
+// instead of submitting an invalid entry.
 if (LINE.length < 1 || LINE.length > 900) {
   throw new Error(`entry.txt must be 1-900 characters, got ${LINE.length}`);
 }
